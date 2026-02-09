@@ -1,0 +1,1 @@
+from .test_concat_customer_config_fields import *
